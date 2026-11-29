@@ -519,6 +519,10 @@ html[data-theme='dark'] .cyber-security {
     --project-accent: #f97316;
 }
 
+.manga-colorization {
+    --project-accent: #d946ef;
+}
+
 .janitorai-voice-studio {
     --project-accent: #7c3aed;
 }

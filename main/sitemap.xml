@@ -5,7 +5,7 @@
     <!-- Main Page -->
     <url>
         <loc>https://projects.kaushikpaul.co.in/</loc>
-        <lastmod>2026-08-22</lastmod>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
         <image:image>
@@ -48,6 +48,14 @@
     <url>
         <loc>https://projects.kaushikpaul.co.in/redirects/manga-ocr.html</loc>
         <lastmod>2026-03-12</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Manga Colorization Project -->
+    <url>
+        <loc>https://projects.kaushikpaul.co.in/redirects/manga-colorization.html</loc>
+        <lastmod>2026-11-29</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
