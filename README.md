@@ -61,6 +61,12 @@ Check out the live website: [https://projects.kaushikpaul.co.in/](https://projec
    - Hosted demo: https://huggingface.co/spaces/kaushikpaul/Manga-Translator-OCR
    - Live at https://projects.kaushikpaul.co.in/manga-ocr
 
+1. **Manga Colorization**
+   - AI manga colorizer: upload a grayscale ZIP/CBZ chapter and get the same archive back in color, with the same file and page names
+   - Runs the Cobra diffusion model on Hugging Face ZeroGPU and uses the archive's own colored pages (usually the cover) as references, so characters keep their colors across pages
+   - Hosted demo: https://huggingface.co/spaces/kaushikpaul/manga-colorization
+   - Live at https://projects.kaushikpaul.co.in/manga-colorization
+
 1. **JanitorAI Voice Studio**
    - Tampermonkey userscript that adds text-to-speech controls to JanitorAI chats
    - Powered by the Kokoro-82M model on Hugging Face Spaces with free CPU and ZeroGPU backends, plus BYOK support for OpenRouter and Mimo

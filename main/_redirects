@@ -7,6 +7,7 @@
 /healthcare /redirects/healthcare-saas.html 302
 /ai-chat /redirects/ai-twin.html 302
 /manga-ocr /redirects/manga-ocr.html 302
+/manga-colorization /redirects/manga-colorization.html 302
 /janitorai-voice-studio /redirects/janitorai-voice-studio.html 302
 /media-toolbox-gpu /redirects/media-toolbox-gpu.html 302
 /media-toolbox-cpu /redirects/media-toolbox-cpu.html 302
