@@ -110,7 +110,13 @@ Open http://localhost:8080. Serve from `main/` so paths match production.
 Note: `_redirects` clean slugs (e.g. `/hf-drive`) only work on Cloudflare
 Pages; locally use `/redirects/<slug>.html` directly.
 
+## Git & Pull Request Workflow
+
+- Default branch is `master`.
+- **Prefer small, focused PRs**: Do **not** bundle an entire issue or multi-part task into one big PR, which is hard to review and follow. Break work into small, logical, self-contained PRs (one cohesive change per PR) targeting `master`.
+- **Auto-merge each PR into `master`**: After verifying a PR's changes, create it against `master` and merge it automatically (for example with `gh pr create --base master` and `gh pr merge --merge --delete-branch`), then sync local `master` (`git checkout master && git pull`) before starting the next PR.
+
 ## Deployment
 
-Push to the repository; Cloudflare Pages builds and deploys automatically.
-Production deploys come from the default branch, PRs get preview deployments.
+- After fixing an issue or completing a task and merging all PRs into `master`, **automatically trigger the deployment hook** at the end so the user can immediately verify the final live status.
+- Read and run the `curl` command on the first line of the local gitignored file `main/deployment-hook.txt` (never commit the webhook URL), and report the returned deployment ID / status.
